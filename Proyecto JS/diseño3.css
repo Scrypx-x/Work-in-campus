@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Playfair+Display:ital,wght@0,400;1,400&display=swap');
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle, #1a1a1a 0%, #0a0a0a 60%, #000000 100%);
+    font-family: 'Playfair Display', serif;
+}
+
+
+#login-form {
+    background: #080808; 
+    padding: 50px 40px;
+    border-radius: 2px;
+    border: 1px solid #222;
+    outline: 4px solid #080808;
+    outline-offset: -10px;
+
+    box-shadow: 
+        0 0 40px rgba(0, 0, 0, 1),
+        0 0 20px rgba(139, 0, 0, 0.15),
+        inset 0 0 100px rgba(139, 0, 0, 0.05);
+        
+    width: 100%;
+    max-width: 360px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+
+#login-form h2 {
+    color: #720f0f;
+    margin: 0 0 12px 0;
+    font-family: 'Cinzel', serif;
+    font-size: 1.6rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+}
+
+
+#login-form p {
+    color: #555;
+    margin-bottom: 35px;
+    font-size: 0.8rem;
+    font-style: italic;
+    letter-spacing: 2px;
+    text-transform: lowercase;
+    font-variant: small-caps;
+}
+
+
+#login-form input {
+    width: 100%;
+    padding: 14px 10px;
+    margin-bottom: 25px;
+    border: none;
+    border-bottom: 1px solid #333;
+    background-color: transparent;
+    color: #d4d4d4;
+    font-size: 1rem;
+    box-sizing: border-box;
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    text-align: center;
+}
+
+#login-form input:focus {
+    outline: none;
+    border-bottom-color: #8b0000;
+    letter-spacing: 3px;
+    background: linear-gradient(to top, rgba(139, 0, 0, 0.05), transparent);
+}
+
+
+#login-form button {
+    width: 100%;
+    padding: 16px;
+    margin-top: 15px;
+    background-color: transparent;
+    color: #720f0f;
+    border: 1px solid #720f0f;
+    border-radius: 0;
+    font-family: 'Cinzel', serif;
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    position: relative;
+}
+
+#login-form button:hover {
+    background-color: #610f0f;
+    color: #000;
+    box-shadow: 0 0 25px rgba(175, 148, 79, 0.4);
+}
+
+#login-form button:active {
+    transform: scale(0.97);
+}
+
+
+#login-form input::placeholder {
+    color: #2a2a2a;
+    transition: color 0.3s ease;
+}
+
+#login-form input:focus::placeholder {
+    color: #441111;
+}
+
+
+#login-form::before {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(139, 0, 0, 0.03) 0%, transparent 70%);
+    pointer-events: none;
+}
